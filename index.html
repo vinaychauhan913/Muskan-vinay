@@ -1,0 +1,226 @@
+<!DOCTYPE html><html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Propose Day Muskan ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      color: #4a1c1c;
+      overflow-x: hidden;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }/* Floating hearts */
+.heart {
+  position: fixed;
+  bottom: -20px;
+  color: #e91e63;
+  font-size: 20px;
+  animation: floatUp 6s linear infinite;
+  opacity: 0.8;
+}
+@keyframes floatUp {
+  0% { transform: translateY(0); opacity: 0; }
+  10% { opacity: 1; }
+  100% { transform: translateY(-110vh); opacity: 0; }
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.92);
+  max-width: 800px;
+  width: 90%;
+  border-radius: 20px;
+  padding: 25px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  animation: fadeIn 2s ease;
+  z-index: 2;
+}
+h1 {
+  text-align: center;
+  color: #c2185b;
+  margin-bottom: 10px;
+}
+h2 {
+  text-align: center;
+  font-weight: normal;
+  margin-top: 0;
+}
+.video {
+  margin: 20px 0;
+  text-align: center;
+}
+video {
+  width: 100%;
+  max-height: 350px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+.poem {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  white-space: pre-line;
+  margin-top: 20px;
+}
+.signature {
+  text-align: right;
+  margin-top: 25px;
+  font-style: italic;
+  font-weight: bold;
+}
+.footer {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 0.9rem;
+  color: #6b3b3b;
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.music-btn {
+  position: fixed;
+  top: 15px;
+  right: 15px;
+  background: #e91e63;
+  color: #fff;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 20px;
+  font-size: 14px;
+  cursor: pointer;
+  z-index: 3;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+  .yes-btn{
+  background:#e91e63;
+  color:#fff;
+  border:none;
+  padding:12px 22px;
+  font-size:16px;
+  border-radius:25px;
+  cursor:pointer;
+  box-shadow:0 5px 15px rgba(0,0,0,0.3);
+  animation:pulse 1.5s infinite;
+}
+@keyframes pulse{
+  0%{transform:scale(1)}
+  50%{transform:scale(1.08)}
+  100%{transform:scale(1)}
+}
+.popup{
+  position:fixed;
+  top:0;left:0;
+  width:100%;height:100%;
+  background:rgba(0,0,0,0.6);
+  display:none;
+  justify-content:center;
+  align-items:center;
+  z-index:10;
+}
+.popup-box{
+  background:#fff;
+  padding:30px;
+  border-radius:20px;
+  text-align:center;
+  max-width:300px;
+  animation:fadeIn 1s ease;
+}
+</style>
+
+</head>
+<body>  <!-- Background Music -->  <audio id="bgMusic" loop>
+    <source src="romantic-music.mp3" type="audio/mpeg">
+  </audio>
+  <button class="music-btn" onclick="toggleMusic()">🎵 Music</button>  <div class="card">
+    <h1>Happy Propose Day ❤️</h1>
+    <h2>My Love, Muskan</h2><div class="video">
+  <!-- Replace with your propose animation video -->
+  <video controls autoplay muted loop>
+    <source src="propose-animation.mp4" type="video/mp4" />
+  </video>
+</div>
+
+<div class="poem">
+
+Propose day hai aaj, Toh suno…
+
+Tum aur tumhari baatein, Tumhara lehza, tumhari aankhein, Mujhe tum mein sab pyara lagta hai.
+
+Tere saath hoon jab se main, Tu hi apna, Saara jahaan paraya lagta hai.
+
+Thak gaya hoon is duniya ki bhaag‑daud se, Ek tera hi sahara achha lagta hai.
+
+Aur izhaar‑e‑mohabbat kise kehte hain, Mujhe nahi pata… Bas tumhara chehra meri aankhon mein Beintehaa achha lagta hai.
+
+Happy Propose Day, my wife ❤️ </div>
+
+<div class="signature">
+  — Your Vinay
+</div>
+
+<div class="footer">
+  Hamesha ke liye ❤️ Vinay & Muskan
+  <br><br>
+  <button class="yes-btn" onclick="showLove()">💍 Yes, Forever</button>
+</div>
+
+  </div>  <script>
+    // Floating hearts generator
+    setInterval(() => {
+      const heart = document.createElement('div');
+      heart.className = 'heart';
+      heart.innerHTML = '❤';
+      heart.style.left = Math.random() * 100 + 'vw';
+      heart.style.fontSize = (Math.random() * 20 + 15) + 'px';
+      document.body.appendChild(heart);
+      setTimeout(() => heart.remove(), 6000);
+    }, 500);
+
+    // Music control
+    const music = document.getElementById('bgMusic');
+    function toggleMusic() {
+      if (music.paused) music.play(); else music.pause();
+    }
+  </script><!-- Baby Section -->
+<div class="card" style="margin-top:30px;">
+  <h2>Our Little Miracle 💕</h2>
+  <p style="text-align:center;font-size:1.05rem;">
+    Jab zindagi ne humein Muskan aur Vinay se <br>
+    Maa‑Papa banaya, tab samjha… <br>
+    Mohabbat ka asli matlab ❤️ <br><br>
+    <strong>Baby Vanya</strong> — tum humari duniya ho 🌸
+  </p>
+</div>
+
+<!-- Ring Animation -->
+<div style="text-align:center;margin-top:25px;font-size:40px;animation:ring 2s infinite;">💍</div>
+
+<!-- QR Section -->
+<div class="card" style="margin-top:25px;text-align:center;">
+  <h3>Scan & Feel the Love 💖</h3>
+  <p>Is page ko hamesha ke liye save kar lo</p>
+  <img src="qr.png" alt="QR Code" style="max-width:200px;border-radius:10px;" />
+</div>
+
+  <!-- Love Popup -->  <div class="popup" id="lovePopup">
+    <div class="popup-box">
+      <h2>She Said YES 💍❤️</h2>
+      <p>Muskan & Vinay<br>Forever Together</p>
+      <p>+ Baby Vanya 👶💕</p>
+      <button class="yes-btn" onclick="closeLove()">Aww ❤️</button>
+    </div>
+  </div>  <script>
+    function showLove(){
+      document.getElementById('lovePopup').style.display='flex';
+    }
+    function closeLove(){
+      document.getElementById('lovePopup').style.display='none';
+    }
+  </script></body>
+</html>
